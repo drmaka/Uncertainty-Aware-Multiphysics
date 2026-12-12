@@ -10,6 +10,7 @@ from . import __version__
 ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = ROOT / "evidence"
 REGISTER = {
+ "scientific_release_gate":"Scientific release gate: outstanding convergence and physical evidence",
  "P01C_mesh_edge_audit":"Verified first-order mesh edge audit; full certification pending",
  "P01D_mapped_quadratic_audit":"Mapped PML and quadratic element conformity checks; electromagnetic convergence pending",
  "gas_benchmark":"Circular-core compressible Poiseuille benchmark",
