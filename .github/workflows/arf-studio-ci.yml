@@ -26,3 +26,5 @@ jobs:
           done
           cat /tmp/arf-studio.log
           exit 1
+
+# Revalidate integrated P01-C evidence and application startup.
