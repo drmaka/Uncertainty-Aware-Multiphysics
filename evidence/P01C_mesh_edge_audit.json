@@ -1,0 +1,41 @@
+{
+  "nodes": 3824153,
+  "audit": {
+    "1": {
+      "triangles": 6245498,
+      "max_edge_um": 0.13541292809215663,
+      "limit_um": 0.13666666666666666,
+      "violations": 0,
+      "min_quality": 0.20514739538162347,
+      "nonpositive_area": 0,
+      "area_um2": 24297.882011086647
+    },
+    "2": {
+      "triangles": 1314207,
+      "max_edge_um": 0.5131247230018859,
+      "limit_um": 0.5499999999999999,
+      "violations": 0,
+      "min_quality": 0.14814279323887006,
+      "nonpositive_area": 0,
+      "area_um2": 65322.92725015477
+    },
+    "3": {
+      "triangles": 86148,
+      "max_edge_um": 0.6290749414927089,
+      "limit_um": 0.6599999999999999,
+      "violations": 0,
+      "min_quality": 0.7751710303596799,
+      "nonpositive_area": 0,
+      "area_um2": 7140.923887019027
+    },
+    "topology": {
+      "nonmanifold_edges": 0,
+      "boundary_edges": 2451,
+      "area_relative_error": 0.0000010952713335177222
+    },
+    "edge_gate_pass": true,
+    "certified": false,
+    "limitations": "Independent edge and topology audit only; cross-wall and mapped radial PML layer certification outstanding."
+  },
+  "scope": "Preliminary first-order mesh edge and topology audit only; not full-vector convergence or sensor certification."
+}
