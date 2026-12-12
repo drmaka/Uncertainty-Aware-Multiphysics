@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 EVIDENCE = ROOT / "evidence"
 REGISTER = {
  "P01C_mesh_edge_audit":"Verified first-order mesh edge audit; full certification pending",
+ "P01D_mapped_quadratic_audit":"Mapped PML and quadratic element conformity checks; electromagnetic convergence pending",
  "gas_benchmark":"Circular-core compressible Poiseuille benchmark",
  "c01_results":"Lossless planar ARROW verification and circular reference",
  "e04_results":"Cylindrical hybrid-mode analytical reference",
@@ -56,7 +57,7 @@ def report(design, geometry_record, optical_record, transport_record=None, scena
               "optical":"lossless planar-film proxy; not fibre confinement loss",
               "transport":"independently benchmarked circular-core tracer; not measured methane response",
               "scenario":"assumed correlated perturbations; not joint sensing reliability",
-              "full_vector_six_capillary":"no certified mesh/PML convergence",
+              "full_vector_six_capillary":"candidate quadratic mapped-PML mesh passed edge and conformity audits; three-level and electromagnetic convergence remain unverified",
               "spectroscopy":"HITRAN molecular-line validation outstanding",
               "robust_optimum":"not computed"
             },"input":design.__dict__}
