@@ -15,5 +15,9 @@ Three scenarios use a Gaussian copula with independent or prespecified latent co
 ## Full-vector evidence
 The evidence snapshot preserves archived calculation records of independent cylindrical reference problems, six-capillary FEM experiments, mode tracking and PML sensitivity. Some six-capillary studies do not meet the preset mesh/PML and modal-continuity criteria, and those results are not certified performance predictions. Their raw high-resolution eigenvector archives are managed separately and are not all bundled with the lightweight interactive application.
 
+## P01-D mapped quadratic mesh evidence
+
+A six-capillary candidate mesh at the nominal geometry was generated with quadratic triangular elements and a four-sector mapped radial PML with 20 radial intervals. Its independent audit recorded 7,710,080 triangles, zero material corner-edge violations, zero radial-ring violations, positive minimum quadratic Jacobian determinants, zero midpoint inconsistencies, and zero non-manifold edges. The original archive has a recorded SHA-256 checksum. These tests demonstrate mesh quality and conformity for this candidate, not resolved cross-wall coverage or convergence of the full-vector electromagnetic eigenproblem. All claims about fibre attenuation, mode overlap, detection sensitivity and statistically robust methane retrieval remain outside the certified scope.
+
 ## Missing sensor-level components
 A converged six-capillary full-vector mode solution, validated complex silica optical constants, documented molecular absorption line data, complete gas-distribution coupling, detector-noise identification, rigorous retrieval uncertainty and held-out robust optimisation remain necessary before reporting joint methane-sensor detection reliability.
