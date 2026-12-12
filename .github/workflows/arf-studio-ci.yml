@@ -1,0 +1,28 @@
+name: ARF Studio checks
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install
+        run: python -m pip install -r requirements.txt pytest
+      - name: Scientific and interface tests
+        run: python -m pytest -q
+      - name: Command-line report
+        run: python -m arfstudio.cli --output /tmp/arf-studio-report.json
+      - name: Streamlit server startup
+        shell: bash
+        run: |
+          streamlit run streamlit_app.py --server.headless true --server.port 8501 > /tmp/arf-studio.log 2>&1 &
+          for i in {1..30}; do
+            if curl --fail --silent http://localhost:8501/_stcore/health > /dev/null; then exit 0; fi
+            sleep 2
+          done
+          cat /tmp/arf-studio.log
+          exit 1
