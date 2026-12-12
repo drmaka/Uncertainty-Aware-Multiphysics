@@ -1,0 +1,49 @@
+{
+  "optical_gate": {
+    "checks": {
+      "eigen_residual_le_1e_9": true,
+      "at_least_two_mode_matches": true,
+      "matched_leakage_change_le_5pct": false,
+      "matched_field_overlap_ge_0_95": false,
+      "subspace_overlap_ge_0_95": false,
+      "pair_overlap_ge_0_95": false
+    },
+    "passed": false,
+    "actual_matched_relative_leakage_changes": [
+      0.2996311260759242,
+      0.9894747632007969
+    ],
+    "actual_matched_overlaps": [
+      0.9443402488616316,
+      0.8845285946213451
+    ],
+    "actual_span_overlaps": [
+      0.9845085339923668,
+      0.9495142454379704
+    ],
+    "actual_pair_overlaps": [
+      0.9839931710481425,
+      0.9459688640711561
+    ],
+    "reported_max_eigen_residual": 9.5081324909766e-12
+  },
+  "required_evidence_present": {
+    "complex_silica_3p2_3p4um": false,
+    "hitran_ch4_h2o_co2_and_partitions": false,
+    "six_capillary_transport_certification": false,
+    "validated_methane_spectral_retrieval": false,
+    "physical_nominal_robust_final_evaluation": false
+  },
+  "missing_evidence": [
+    "complex_silica_3p2_3p4um",
+    "hitran_ch4_h2o_co2_and_partitions",
+    "six_capillary_transport_certification",
+    "validated_methane_spectral_retrieval",
+    "physical_nominal_robust_final_evaluation"
+  ],
+  "release_permitted": false,
+  "status": "BLOCKED: numerical convergence and scientific evidence incomplete",
+  "policy": "Passing code tests cannot substitute for sensor-level certification.",
+  "criteria": "Frozen P03 optical convergence and physical held-out paired inference",
+  "scope": "Historical optical convergence gate and outstanding sensor-level evidence; P01-D mesh quality and conformity passed separately. Not a certified sensor release."
+}
