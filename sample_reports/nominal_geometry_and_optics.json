@@ -1,0 +1,70 @@
+{
+  "software": "ARF Multiphysics Studio",
+  "version": "0.1.0",
+  "geometry": {
+    "core_diameter_um": 100.0,
+    "wall_um": 0.82,
+    "gap_um": 8.0,
+    "capillary_outer_radius_um": 42.0,
+    "lumen_radius_um": 41.18,
+    "capillary_centre_radius_um": 92.0,
+    "jacket_inner_radius_um": 134.0,
+    "jacket_outer_radius_um": 159.0,
+    "fibre_outer_diameter_um": 318.0,
+    "minimum_pairwise_gap_um": 7.999999999999972,
+    "centres_um": [
+      [
+        92.0,
+        0.0
+      ],
+      [
+        46.00000000000001,
+        79.67433714816835
+      ],
+      [
+        -45.99999999999998,
+        79.67433714816836
+      ],
+      [
+        -92.0,
+        1.126675055215565e-14
+      ],
+      [
+        -46.00000000000004,
+        -79.67433714816833
+      ],
+      [
+        46.00000000000001,
+        -79.67433714816835
+      ]
+    ]
+  },
+  "optical_planar_screen": {
+    "TE": 0.002566993178217655,
+    "TM": 0.010153674907759307,
+    "planar_neff": 0.9996808942757814,
+    "silica_real_n": 1.4116062039032846,
+    "basis": "lossless planar-film proxy",
+    "units": "dimensionless power transmission"
+  },
+  "ideal_circular_transport": null,
+  "hypothetical_geometry_scenario": null,
+  "status": {
+    "geometry": "analytical construction",
+    "optical": "lossless planar-film proxy; not fibre confinement loss",
+    "transport": "independently benchmarked circular-core tracer; not measured methane response",
+    "scenario": "assumed correlated perturbations; not joint sensing reliability",
+    "full_vector_six_capillary": "no certified mesh/PML convergence",
+    "spectroscopy": "HITRAN molecular-line validation outstanding",
+    "robust_optimum": "not computed"
+  },
+  "input": {
+    "diameter_um": 100.0,
+    "wall_um": 0.82,
+    "gap_um": 8.0,
+    "jacket_um": 25.0,
+    "length_m": 5.2,
+    "pressure_bar": 2.0,
+    "wavelength_um": 3.3
+  }
+}

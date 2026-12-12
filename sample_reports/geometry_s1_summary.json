@@ -1,0 +1,14 @@
+{
+  "scenario": "S1 \u2014 positive scale and wall correlation",
+  "draws": 500,
+  "seed": 31001,
+  "geometry_admissibility_fraction": 1.0,
+  "TE_p10": 0.002437372341394007,
+  "TE_median": 0.002572820512984085,
+  "TE_p90": 0.002717354855706327,
+  "TM_p10": 0.00964272473210618,
+  "TM_median": 0.010176632761243143,
+  "TM_p90": 0.010745727726522413,
+  "covariance_type": "Gaussian copula; truncated normal \u00b13\u03c3 marginals; assumed correlations",
+  "interpretation": "geometry/planar-screening scenario only; not sensing reliability or fabrication yield"
+}

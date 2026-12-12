@@ -1,0 +1,8 @@
+{
+  "t10_s": 0.8425772608997544,
+  "t90_s": 7.620115323044484,
+  "response_10_90_s": 6.777538062144729,
+  "mass_balance_error": 1.3620762237516083e-13,
+  "mass_flow_kg_s": 1.2428375232531592e-08,
+  "model": "idealised pressure-driven circular-core tracer benchmark"
+}
