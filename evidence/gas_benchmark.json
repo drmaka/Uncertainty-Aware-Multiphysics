@@ -1,0 +1,51 @@
+{
+  "assumptions": {
+    "radius_m": 5e-05,
+    "length_m": 5.2,
+    "viscosity_Pas": 1.8e-05,
+    "temperature_K": 296.0,
+    "inlet_Pa": 301325.0,
+    "outlet_Pa": 101325.0,
+    "molar_mass": 0.02897
+  },
+  "analytical_mass_flow_kg_s": 1.2428375232531592e-08,
+  "outlet_velocity_m_s": 1.326738292411868,
+  "Re": 8.791277123814611,
+  "rows": [
+    {
+      "n": 16,
+      "mass_flow": 1.2428375232531592e-08,
+      "relative_error": 0.0,
+      "mass_balance": 7.587362633227887e-15,
+      "residence_s": 8.424659152176218
+    },
+    {
+      "n": 32,
+      "mass_flow": 1.2428375232531592e-08,
+      "relative_error": 0.0,
+      "mass_balance": 1.82362926447758e-14,
+      "residence_s": 8.427136622194256
+    },
+    {
+      "n": 64,
+      "mass_flow": 1.242837523253159e-08,
+      "relative_error": 1.1102230246251565e-16,
+      "mass_balance": 4.9916859429130835e-14,
+      "residence_s": 8.42775846868921
+    },
+    {
+      "n": 128,
+      "mass_flow": 1.2428375232531592e-08,
+      "relative_error": 0.0,
+      "mass_balance": 9.850260260681818e-14,
+      "residence_s": 8.427914092133962
+    },
+    {
+      "n": 256,
+      "mass_flow": 1.242837523253159e-08,
+      "relative_error": 1.1102230246251565e-16,
+      "mass_balance": 1.9966743771652334e-13,
+      "residence_s": 8.427953008230299
+    }
+  ]
+}
