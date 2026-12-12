@@ -1,0 +1,76 @@
+{
+  "record_type": "preliminary_quadratic_mesh_validation",
+  "date": "2026-12-12",
+  "geometry": "six-capillary hollow-core antiresonant fibre; nominal D=100 µm, wall t=0.82 µm, adjacent gap=8 µm",
+  "mesh": {
+    "polynomial_order": 2,
+    "mapped_PML_sectors": 4,
+    "mapped_PML_radial_intervals": 20,
+    "physical_groups": {
+      "1": "silica",
+      "2": "gas",
+      "3": "PML"
+    },
+    "material_metrics": {
+      "silica": {
+        "triangles": 6245490,
+        "max_corner_edge_um": 0.13541292809215663,
+        "violations": 0,
+        "radial_ring_violations": 0,
+        "min_det_jac": 0.0003359744012974852
+      },
+      "gas": {
+        "triangles": 1317550,
+        "max_corner_edge_um": 0.5141366124547478,
+        "violations": 0,
+        "radial_ring_violations": 0,
+        "min_det_jac": 0.0007760983857194401
+      },
+      "PML": {
+        "triangles": 147040,
+        "max_corner_edge_um": 0.4457738185377889,
+        "violations": 0,
+        "radial_ring_violations": 0,
+        "min_det_jac": 0.09519685639659059
+      }
+    },
+    "independent_conformity": {
+      "triangles": 7710080,
+      "midpoint_mismatches": 0,
+      "nonmanifold": 0,
+      "boundary_edges": 3676,
+      "conformity_pass": true,
+      "wall_certified": false
+    },
+    "total_triangles": 7710080,
+    "max_corner_edge_requirements_um": {
+      "silica": 0.13666666666666666,
+      "gas": 0.5499999999999999,
+      "PML": 0.6599999999999999
+    }
+  },
+  "evidence_integrity": {
+    "source_workflows": [
+      "P01-D mapped quadratic candidate",
+      "P01-D independent conformity audit"
+    ],
+    "full_archive_size_bytes": 424456502,
+    "full_archive_sha256": "7eddfc98ada51c6349f3335f28707c277dc17d0f8915c38b0ad80d46d1f2b804",
+    "source_code": "research_sources/fiber_mesh_p01d.py",
+    "raw_mesh_availability": "Preserved in separate original research repository release; large binary raw mesh is not bundled with the public Streamlit application."
+  },
+  "gates": {
+    "material_corner_edge_limits": "passed",
+    "radial_ring_violations": "zero",
+    "positive_quadratic_minimum_Jacobians": "passed",
+    "quadratic_midpoint_conformity": "passed",
+    "nonmanifold_connectivity": "zero",
+    "cross_wall_resolution": "unverified",
+    "full_vector_modes": "unverified",
+    "three_level_mesh_convergence": "unverified",
+    "PML_parameter_convergence": "unverified",
+    "R01_certified": false,
+    "sensor_performance_certified": false
+  },
+  "interpretation": "Mesh and conformity validations are passed checks for one candidate discretisation, not certification of fibre confinement loss, methane detection limit, or robust sensing reliability."
+}
