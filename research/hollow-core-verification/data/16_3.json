@@ -1,0 +1,191 @@
+{
+  "sigma": 3,
+  "mesh": "six_mesh.npz",
+  "dofs": 116449,
+  "modes": [
+    {
+      "neff": [
+        0.9997211138541167,
+        1.1559488369143357e-7
+      ],
+      "residual": 9.695524648037755e-16,
+      "loss_db_m": 1.9116960719235132,
+      "gas_power_fraction": 0.9957810658664199,
+      "core_power_fraction": 0.9891351718219781,
+      "relative_sensitivity_index1_percent": 99.60588528809728,
+      "effective_area_um2": 4414.755543555095,
+      "physical_power": 0.1523301091513353
+    },
+    {
+      "neff": [
+        0.9997213311005395,
+        2.2036855856813687e-8
+      ],
+      "residual": 6.475029393331274e-16,
+      "loss_db_m": 0.3644432126552446,
+      "gas_power_fraction": 0.9991710922420622,
+      "core_power_fraction": 0.9931806620981987,
+      "relative_sensitivity_index1_percent": 99.94496077643242,
+      "effective_area_um2": 4365.204745387254,
+      "physical_power": 0.2357730763824354
+    },
+    {
+      "neff": [
+        0.9996843085007309,
+        0.00003929022222747041
+      ],
+      "residual": 1.0194912867009173e-15,
+      "loss_db_m": 649.7775775072938,
+      "gas_power_fraction": 0.10700491689090523,
+      "core_power_fraction": 0.0005555528422388435,
+      "relative_sensitivity_index1_percent": 10.703870810114552,
+      "effective_area_um2": 13684.492116648436,
+      "physical_power": 0.18082358513650998
+    },
+    {
+      "neff": [
+        0.9996915474457656,
+        0.00004229015782464063
+      ],
+      "residual": 1.0967001658165904e-15,
+      "loss_db_m": 699.3901980142932,
+      "gas_power_fraction": 0.11973018857714476,
+      "core_power_fraction": 0.000802295518979295,
+      "relative_sensitivity_index1_percent": 11.97671310546319,
+      "effective_area_um2": 13855.51563485356,
+      "physical_power": 0.17602139948215015
+    },
+    {
+      "neff": [
+        0.9996404456215259,
+        0.000034639398398961165
+      ],
+      "residual": 1.131759156429554e-15,
+      "loss_db_m": 572.8627404466611,
+      "gas_power_fraction": 0.14528894413633592,
+      "core_power_fraction": 0.0005145979914568009,
+      "relative_sensitivity_index1_percent": 14.534120220196034,
+      "effective_area_um2": 15270.710960069244,
+      "physical_power": 0.18425632297647615
+    },
+    {
+      "neff": [
+        0.999757560704901,
+        0.000023373394677554772
+      ],
+      "residual": 1.4003737771086317e-15,
+      "loss_db_m": 386.54675160083,
+      "gas_power_fraction": 0.126816575250536,
+      "core_power_fraction": 0.0037624660281203866,
+      "relative_sensitivity_index1_percent": 12.684732802732814,
+      "effective_area_um2": 11094.406081538482,
+      "physical_power": 0.18060250847400977
+    },
+    {
+      "neff": [
+        0.9996083601979396,
+        0.000030889821129485894
+      ],
+      "residual": 1.2326244701282777e-15,
+      "loss_db_m": 510.85262452696514,
+      "gas_power_fraction": 0.11530269967796948,
+      "core_power_fraction": 0.00008478575405312372,
+      "relative_sensitivity_index1_percent": 11.534787449670546,
+      "effective_area_um2": 13567.919153839035,
+      "physical_power": 0.19029253278201538
+    },
+    {
+      "neff": [
+        0.9997736352117803,
+        0.00006015474807283355
+      ],
+      "residual": 1.2324125647240487e-15,
+      "loss_db_m": 994.8329192956019,
+      "gas_power_fraction": 0.11778037178273035,
+      "core_power_fraction": 0.0006470283413394567,
+      "relative_sensitivity_index1_percent": 11.780703914819792,
+      "effective_area_um2": 12109.303413477615,
+      "physical_power": 0.18884656451596932
+    },
+    {
+      "neff": [
+        0.9998103152164003,
+        0.00003566129997172554
+      ],
+      "residual": 6.883094359311145e-15,
+      "loss_db_m": 589.7628415597944,
+      "gas_power_fraction": 0.11454595208740889,
+      "core_power_fraction": 0.0010930671019970504,
+      "relative_sensitivity_index1_percent": 11.456768383372442,
+      "effective_area_um2": 13460.95475618426,
+      "physical_power": 0.18088480570741783
+    },
+    {
+      "neff": [
+        0.9998150287247809,
+        0.000049480130585866414
+      ],
+      "residual": 4.224030038723552e-14,
+      "loss_db_m": 818.2972140165161,
+      "gas_power_fraction": 0.12192270167499275,
+      "core_power_fraction": 0.0019475596658847028,
+      "relative_sensitivity_index1_percent": 12.194525804488023,
+      "effective_area_um2": 16105.733776421805,
+      "physical_power": 0.1855900683572667
+    },
+    {
+      "neff": [
+        0.9995665851304006,
+        0.000016474336881860412
+      ],
+      "residual": 2.3016412535740134e-14,
+      "loss_db_m": 272.4508568101197,
+      "gas_power_fraction": 0.29889329543299104,
+      "core_power_fraction": 0.0006384050843083577,
+      "relative_sensitivity_index1_percent": 29.902289640264264,
+      "effective_area_um2": 16693.405637117066,
+      "physical_power": 0.18569493010046062
+    },
+    {
+      "neff": [
+        0.9995474709099537,
+        0.000041145208079199656
+      ],
+      "residual": 6.403280273461158e-11,
+      "loss_db_m": 680.4551391171186,
+      "gas_power_fraction": 0.17351640421319314,
+      "core_power_fraction": 0.0004740941186685016,
+      "relative_sensitivity_index1_percent": 17.359496098292336,
+      "effective_area_um2": 15663.332792620484,
+      "physical_power": 0.1882211015799407
+    }
+  ],
+  "certified": false,
+  "mesh_stats": {
+    "vertices": 29305,
+    "triangles": 58352,
+    "nonmanifold": 0,
+    "min_area": 0.022537929935709355,
+    "min_quality": 0.01366370323608345,
+    "median_quality": 0.5105565575484889,
+    "domains": {
+      "1": {
+        "max_edge": 2.1667458856952195,
+        "target": 2.1866666666666665,
+        "fraction_passing": 1
+      },
+      "2": {
+        "max_edge": 8.774793131100441,
+        "target": 8.8,
+        "fraction_passing": 1
+      },
+      "3": {
+        "max_edge": 5.234478036987029,
+        "target": 5.28,
+        "fraction_passing": 1
+      }
+    }
+  },
+  "scale": 16,
+  "limitation": "Exploratory polygonal low-order FEM; centroid sensor estimates for index-one gas; no mode certification or convergence claim."
+}

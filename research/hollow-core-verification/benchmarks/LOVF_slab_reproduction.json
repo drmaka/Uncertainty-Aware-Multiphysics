@@ -1,0 +1,31 @@
+{
+  "run": 48977986487,
+  "job": 150643805913,
+  "artifact": 16618386293,
+  "artifact_sha256": "7389fed611d1346f732386af93988dbd316c869e23c03d809ce5a4f634763141",
+  "reference_beta2": [
+    39.85509697804243,
+    1.5102144982028534
+  ],
+  "field_matching": [
+    {
+      "dofs": 2625,
+      "overlap": 0.9957339990535538,
+      "loss_error": 0.006375139350840886,
+      "residual": 1.135610186680968e-14
+    },
+    {
+      "dofs": 10881,
+      "overlap": 0.9990995677651318,
+      "loss_error": 0.0012209381993522062,
+      "residual": 4.934284467628204e-14
+    },
+    {
+      "dofs": 44289,
+      "overlap": 0.99977944554408,
+      "loss_error": 0.00028354845714440025,
+      "residual": 2.1493333828837856e-13
+    }
+  ],
+  "scope": "Slab only; cylindrical and full fibre remain unverified."
+}

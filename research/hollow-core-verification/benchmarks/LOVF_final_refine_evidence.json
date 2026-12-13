@@ -1,0 +1,1013 @@
+{
+  "run": 48982471972,
+  "results": [
+    {
+      "name": "tracking (radial384, 384 60 10 3 .125)",
+      "data": {
+        "cluster_coupling_singular_values": [
+          0.3469115534891781,
+          0.3469113915892706
+        ],
+        "left_residuals": [
+          5.0624147363873687e-14,
+          4.464169034040184e-14
+        ],
+        "adjoint_cluster_eigenvalues": [
+          [
+            3.6228867240620772,
+            -0.0000030295676895765056
+          ],
+          [
+            3.6228867240620777,
+            -0.000003029567689575215
+          ]
+        ],
+        "coefficient_cluster_indicator": 2.882580463612912,
+        "onset": 60,
+        "thickness": 10,
+        "sigma": 3,
+        "selected": [
+          0,
+          1
+        ],
+        "pair_singular_values": [
+          0.999988677222468,
+          0.9999886688615813
+        ],
+        "pair_sample_singular_values": [
+          1.0794828048451652,
+          0.9136284113596893
+        ],
+        "N": 384,
+        "dofs": 401281,
+        "triangles": 200832,
+        "reference": {
+          "m": 1,
+          "success": true,
+          "beta2": [
+            3.6228846794839717,
+            0.000003041712175557088
+          ],
+          "neff": [
+            0.9996807436807057,
+            4.1965744962052474e-7
+          ],
+          "det_residual": 5.323478392191753e-11,
+          "singular_ratio": 4.805385184772688e-11
+        },
+        "candidates": [
+          {
+            "core_subspace_overlap_squared": 0.9999773462155152,
+            "neff": [
+              0.9996810257660118,
+              4.1798178720684985e-7
+            ],
+            "residual": 1.486728467825198e-14,
+            "relative_loss_error": 0.003992929031023107
+          },
+          {
+            "core_subspace_overlap_squared": 0.9999773462127409,
+            "neff": [
+              0.9996810257660119,
+              4.179817872066734e-7
+            ],
+            "residual": 1.4728969358324762e-14,
+            "relative_loss_error": 0.003992929031443548
+          },
+          {
+            "core_subspace_overlap_squared": 3.3225235078843146e-25,
+            "neff": [
+              0.9994859659534598,
+              1.8208182118011101e-9
+            ],
+            "residual": 1.8279982017766443e-14,
+            "relative_loss_error": 0.9956611798183314
+          },
+          {
+            "core_subspace_overlap_squared": 1.628746202454518e-25,
+            "neff": [
+              0.9994859659534598,
+              1.820818166152355e-9
+            ],
+            "residual": 2.0363109954628122e-14,
+            "relative_loss_error": 0.9956611799271077
+          },
+          {
+            "core_subspace_overlap_squared": 8.57802138039369e-28,
+            "neff": [
+              0.9991892322008855,
+              0.000002723795001477014
+            ],
+            "residual": 7.111410063817591e-13,
+            "relative_loss_error": 5.490519836928918
+          },
+          {
+            "core_subspace_overlap_squared": 1.3123309202459124e-28,
+            "neff": [
+              0.9991909477049665,
+              7.375690907010435e-7
+            ],
+            "residual": 3.6157165588889617e-13,
+            "relative_loss_error": 0.7575503338925362
+          },
+          {
+            "core_subspace_overlap_squared": 4.830818897712017e-28,
+            "neff": [
+              0.9991898103049526,
+              0.0000016923009960459904
+            ],
+            "residual": 1.0645327721628833e-12,
+            "relative_loss_error": 3.0325770400984267
+          },
+          {
+            "core_subspace_overlap_squared": 1.563597443969292e-27,
+            "neff": [
+              0.9991898103049527,
+              0.00000169230099589975
+            ],
+            "residual": 2.5764887150265655e-12,
+            "relative_loss_error": 3.0325770397499516
+          },
+          {
+            "core_subspace_overlap_squared": 0.46407360579447027,
+            "neff": [
+              1.0000651062592234,
+              0.0003258720722493176
+            ],
+            "residual": 1.447247134980624e-13,
+            "relative_loss_error": 775.5192123814015
+          },
+          {
+            "core_subspace_overlap_squared": 0.4640893279156875,
+            "neff": [
+              1.0000651062592234,
+              0.00032587207224923866
+            ],
+            "residual": 2.037312719002189e-13,
+            "relative_loss_error": 775.5192123812135
+          },
+          {
+            "core_subspace_overlap_squared": 1.9010248893411137e-26,
+            "neff": [
+              0.9999971842531813,
+              0.0003880844836025514
+            ],
+            "residual": 2.428503581350664e-13,
+            "relative_loss_error": 923.7649099366085
+          },
+          {
+            "core_subspace_overlap_squared": 1.0492250344244853e-23,
+            "neff": [
+              0.9999971842531808,
+              0.00038808448360287017
+            ],
+            "residual": 1.038815669555339e-12,
+            "relative_loss_error": 923.7649099373681
+          }
+        ],
+        "certified": false,
+        "limitation": "Polygonal geometry, exploratory nearest spectrum only; Core transverse E matching only; full-vector and PML convergence pending."
+      }
+    },
+    {
+      "name": "tracking (strength384, 384 60 10 4 .25)",
+      "data": {
+        "cluster_coupling_singular_values": [
+          0.3469561600570513,
+          0.3469559893022263
+        ],
+        "left_residuals": [
+          2.371765586920935e-14,
+          2.099222610512051e-14
+        ],
+        "adjoint_cluster_eigenvalues": [
+          [
+            3.6228866034585443,
+            -0.000003090888490701689
+          ],
+          [
+            3.6228866034585456,
+            -0.0000030908884906982096
+          ]
+        ],
+        "coefficient_cluster_indicator": 2.8822099368024463,
+        "onset": 60,
+        "thickness": 10,
+        "sigma": 4,
+        "selected": [
+          0,
+          1
+        ],
+        "pair_singular_values": [
+          0.9999886620503788,
+          0.9999886508025705
+        ],
+        "pair_sample_singular_values": [
+          1.0434421022437954,
+          0.9545829347233565
+        ],
+        "N": 384,
+        "dofs": 283009,
+        "triangles": 141696,
+        "reference": {
+          "m": 1,
+          "success": true,
+          "beta2": [
+            3.6228846794839717,
+            0.0000030417121755572298
+          ],
+          "neff": [
+            0.9996807436807057,
+            4.1965744962054433e-7
+          ],
+          "det_residual": 5.3234819752130254e-11,
+          "singular_ratio": 4.805390032613507e-11
+        },
+        "candidates": [
+          {
+            "core_subspace_overlap_squared": 0.9999773129815452,
+            "neff": [
+              0.9996810091266511,
+              4.264420700515829e-7
+            ],
+            "residual": 1.6838301846934107e-14,
+            "relative_loss_error": 0.016167043947803883
+          },
+          {
+            "core_subspace_overlap_squared": 0.9999773129812191,
+            "neff": [
+              0.9996810091266513,
+              4.2644207005111266e-7
+            ],
+            "residual": 1.5901152429809446e-14,
+            "relative_loss_error": 0.016167043946683224
+          },
+          {
+            "core_subspace_overlap_squared": 1.2970738710841295e-21,
+            "neff": [
+              0.9996725903984958,
+              7.984389492656251e-9
+            ],
+            "residual": 3.545329137033767e-15,
+            "relative_loss_error": 0.9809740313203643
+          },
+          {
+            "core_subspace_overlap_squared": 1.2379218959537765e-21,
+            "neff": [
+              0.9996725903984958,
+              7.984389539486394e-9
+            ],
+            "residual": 3.357605772526759e-15,
+            "relative_loss_error": 0.980974031208773
+          },
+          {
+            "core_subspace_overlap_squared": 8.342786074328575e-22,
+            "neff": [
+              1.0000971961125198,
+              0.00018599324840838432
+            ],
+            "residual": 5.057988821002246e-13,
+            "relative_loss_error": 442.20254192213207
+          },
+          {
+            "core_subspace_overlap_squared": 2.5247339351292653e-28,
+            "neff": [
+              0.9991909507557071,
+              7.496474298642771e-7
+            ],
+            "residual": 3.568604857116888e-13,
+            "relative_loss_error": 0.7863317582998011
+          },
+          {
+            "core_subspace_overlap_squared": 0.5112293173199173,
+            "neff": [
+              1.0000802832541964,
+              0.00021053598172637958
+            ],
+            "residual": 3.4665222551131956e-13,
+            "relative_loss_error": 500.6853195784965
+          },
+          {
+            "core_subspace_overlap_squared": 0.5112350179708489,
+            "neff": [
+              1.0000802832541966,
+              0.0002105359817266004
+            ],
+            "residual": 3.3293348971138797e-13,
+            "relative_loss_error": 500.6853195790227
+          },
+          {
+            "core_subspace_overlap_squared": 1.1959535343525503e-23,
+            "neff": [
+              1.0000317441317714,
+              0.00028578971833176256
+            ],
+            "residual": 3.385599370797538e-13,
+            "relative_loss_error": 680.0071371071206
+          },
+          {
+            "core_subspace_overlap_squared": 5.519234877502501e-23,
+            "neff": [
+              1.0000317441317705,
+              0.0002857897183312194
+            ],
+            "residual": 4.1710924317644157e-13,
+            "relative_loss_error": 680.0071371058261
+          },
+          {
+            "core_subspace_overlap_squared": 2.300606072321195e-28,
+            "neff": [
+              0.999189794931128,
+              0.0000016801097784272126
+            ],
+            "residual": 9.288502934777445e-13,
+            "relative_loss_error": 3.003526638086309
+          },
+          {
+            "core_subspace_overlap_squared": 5.2299642341333184e-27,
+            "neff": [
+              0.999189794931128,
+              0.0000016801097783154206
+            ],
+            "residual": 3.68975245719635e-12,
+            "relative_loss_error": 3.0035266378199204
+          }
+        ],
+        "certified": false,
+        "limitation": "Polygonal geometry, exploratory nearest spectrum only; Core transverse E matching only; full-vector and PML convergence pending."
+      }
+    },
+    {
+      "name": "tracking (fine384, 384 60 10 3 .25)",
+      "data": {
+        "cluster_coupling_singular_values": [
+          0.3469802980937237,
+          0.34698013633202995
+        ],
+        "left_residuals": [
+          3.118973338541024e-14,
+          2.879392940337277e-14
+        ],
+        "adjoint_cluster_eigenvalues": [
+          [
+            3.6228867240621625,
+            -0.0000030295931255695895
+          ],
+          [
+            3.6228867240621634,
+            -0.000003029593125567753
+          ]
+        ],
+        "coefficient_cluster_indicator": 2.8820093581469073,
+        "onset": 60,
+        "thickness": 10,
+        "sigma": 3,
+        "selected": [
+          0,
+          1
+        ],
+        "pair_singular_values": [
+          0.9999886772243085,
+          0.9999886688641094
+        ],
+        "pair_sample_singular_values": [
+          1.049814759837037,
+          0.9475700343659442
+        ],
+        "N": 384,
+        "dofs": 283009,
+        "triangles": 141696,
+        "reference": {
+          "m": 1,
+          "success": true,
+          "beta2": [
+            3.6228846794839717,
+            0.000003041712175557088
+          ],
+          "neff": [
+            0.9996807436807057,
+            4.1965744962052474e-7
+          ],
+          "det_residual": 5.323478392191753e-11,
+          "singular_ratio": 4.805385184772688e-11
+        },
+        "candidates": [
+          {
+            "core_subspace_overlap_squared": 0.9999773462182197,
+            "neff": [
+              0.9996810257660236,
+              4.17985296546445e-7
+            ],
+            "residual": 1.498257997228467e-14,
+            "relative_loss_error": 0.003984566640224729
+          },
+          {
+            "core_subspace_overlap_squared": 0.9999773462118635,
+            "neff": [
+              0.9996810257660237,
+              4.179852965461867e-7
+            ],
+            "residual": 1.5406161363523483e-14,
+            "relative_loss_error": 0.003984566640840348
+          },
+          {
+            "core_subspace_overlap_squared": 1.3076120059086153e-21,
+            "neff": [
+              0.9996725965665696,
+              5.76921392894203e-9
+            ],
+            "residual": 4.651482148573434e-15,
+            "relative_loss_error": 0.9862525640039064
+          },
+          {
+            "core_subspace_overlap_squared": 1.8382796877161672e-21,
+            "neff": [
+              0.9996725965665696,
+              5.76921393103968e-9
+            ],
+            "residual": 3.9354698742028435e-15,
+            "relative_loss_error": 0.9862525639989079
+          },
+          {
+            "core_subspace_overlap_squared": 1.542048175419946e-27,
+            "neff": [
+              0.999189232457704,
+              0.0000027236253401970276
+            ],
+            "residual": 3.732317582643379e-13,
+            "relative_loss_error": 5.490115551766961
+          },
+          {
+            "core_subspace_overlap_squared": 6.465555244337308e-28,
+            "neff": [
+              0.9991909476463843,
+              7.376601666389753e-7
+            ],
+            "residual": 2.7500242648522033e-13,
+            "relative_loss_error": 0.7577673583681273
+          },
+          {
+            "core_subspace_overlap_squared": 1.1169573384773976e-27,
+            "neff": [
+              0.9991898102921133,
+              0.00000169230025651393
+            ],
+            "residual": 1.0499388332858264e-12,
+            "relative_loss_error": 3.0325752778705404
+          },
+          {
+            "core_subspace_overlap_squared": 1.3757168913716137e-25,
+            "neff": [
+              0.999189810292113,
+              0.0000016923002560733689
+            ],
+            "residual": 1.7500225561333612e-11,
+            "relative_loss_error": 3.0325752768207295
+          },
+          {
+            "core_subspace_overlap_squared": 0.46406572968333804,
+            "neff": [
+              1.000065091143631,
+              0.00032588083686866325
+            ],
+            "residual": 6.800810880859442e-13,
+            "relative_loss_error": 775.5400975565691
+          },
+          {
+            "core_subspace_overlap_squared": 0.4640898134476088,
+            "neff": [
+              1.000065091143631,
+              0.0003258808368691791
+            ],
+            "residual": 6.139303367040592e-12,
+            "relative_loss_error": 775.5400975577983
+          },
+          {
+            "core_subspace_overlap_squared": 1.1900739864240894e-24,
+            "neff": [
+              0.9999971524608253,
+              0.00038809325653416717
+            ],
+            "residual": 3.6424775448356944e-13,
+            "relative_loss_error": 923.78581491905
+          },
+          {
+            "core_subspace_overlap_squared": 4.760796443099406e-22,
+            "neff": [
+              0.999997152460822,
+              0.0003880932565345115
+            ],
+            "residual": 2.0348972302054407e-11,
+            "relative_loss_error": 923.7858149198706
+          }
+        ],
+        "certified": false,
+        "limitation": "Polygonal geometry, exploratory nearest spectrum only; Core transverse E matching only; full-vector and PML convergence pending."
+      }
+    },
+    {
+      "name": "tracking (fine512, 512 60 10 3 .25)",
+      "data": {
+        "cluster_coupling_singular_values": [
+          0.345965718419963,
+          0.3459654339360888
+        ],
+        "left_residuals": [
+          1.670935690018026e-13,
+          1.6493617922731689e-13
+        ],
+        "adjoint_cluster_eigenvalues": [
+          [
+            3.6228858490603915,
+            -0.00000299131617103618
+          ],
+          [
+            3.622885849060386,
+            -0.000002991316171049828
+          ]
+        ],
+        "coefficient_cluster_indicator": 2.8904621731219913,
+        "onset": 60,
+        "thickness": 10,
+        "sigma": 3,
+        "selected": [
+          1,
+          0
+        ],
+        "pair_singular_values": [
+          0.9999937743327615,
+          0.999993767587287
+        ],
+        "pair_sample_singular_values": [
+          1.0109761300787836,
+          0.988902049957895
+        ],
+        "N": 512,
+        "dofs": 451073,
+        "triangles": 225792,
+        "reference": {
+          "m": 1,
+          "success": true,
+          "beta2": [
+            3.6228846794839717,
+            0.0000030417121755572298
+          ],
+          "neff": [
+            0.9996807436807057,
+            4.1965744962054433e-7
+          ],
+          "det_residual": 5.3234819752130254e-11,
+          "singular_ratio": 4.805390032613507e-11
+        },
+        "candidates": [
+          {
+            "core_subspace_overlap_squared": 0.9999875419581938,
+            "neff": [
+              0.9996809050442335,
+              4.1270437183681335e-7
+            ],
+            "residual": 4.6435858919636224e-14,
+            "relative_loss_error": 0.01656846027639447
+          },
+          {
+            "core_subspace_overlap_squared": 0.9999875419590005,
+            "neff": [
+              0.9996809050442341,
+              4.127043718352214e-7
+            ],
+            "residual": 3.392925911450824e-14,
+            "relative_loss_error": 0.01656846028018788
+          },
+          {
+            "core_subspace_overlap_squared": 8.076184919936749e-26,
+            "neff": [
+              0.9999137861255091,
+              4.892510471476252e-9
+            ],
+            "residual": 7.70975484507965e-14,
+            "relative_loss_error": 0.9883416570445727
+          },
+          {
+            "core_subspace_overlap_squared": 1.9276670272865178e-25,
+            "neff": [
+              0.9999137861255093,
+              4.8925104725377044e-9
+            ],
+            "residual": 6.122867623098199e-14,
+            "relative_loss_error": 0.9883416570420434
+          },
+          {
+            "core_subspace_overlap_squared": 5.572502545527148e-29,
+            "neff": [
+              0.999190233596524,
+              7.006292387151258e-7
+            ],
+            "residual": 6.551740698203123e-13,
+            "relative_loss_error": 0.6695265134662498
+          },
+          {
+            "core_subspace_overlap_squared": 1.3610462918215719e-27,
+            "neff": [
+              0.9991893036375593,
+              0.0000027245179889869056
+            ],
+            "residual": 5.545675999472431e-13,
+            "relative_loss_error": 5.492242640873941
+          },
+          {
+            "core_subspace_overlap_squared": 2.701803063764174e-28,
+            "neff": [
+              0.9991895328922997,
+              0.0000016711322852375662
+            ],
+            "residual": 4.5017514200574193e-13,
+            "relative_loss_error": 2.9821342067169536
+          },
+          {
+            "core_subspace_overlap_squared": 1.8824007600905072e-28,
+            "neff": [
+              0.9991895328922994,
+              0.000001671132285098719
+            ],
+            "residual": 3.743232914175261e-13,
+            "relative_loss_error": 2.982134206386095
+          },
+          {
+            "core_subspace_overlap_squared": 0.46774541338197917,
+            "neff": [
+              1.000065110152826,
+              0.00032587573940682737
+            ],
+            "residual": 9.197593694782321e-13,
+            "relative_loss_error": 775.5279508358193
+          },
+          {
+            "core_subspace_overlap_squared": 0.46775251393379325,
+            "neff": [
+              1.0000651101528257,
+              0.0003258757394068221
+            ],
+            "residual": 8.573079693410769e-13,
+            "relative_loss_error": 775.5279508358068
+          },
+          {
+            "core_subspace_overlap_squared": 1.4315529818311728e-24,
+            "neff": [
+              0.9999971601766384,
+              0.00038806929990211177
+            ],
+            "residual": 7.175721498628549e-13,
+            "relative_loss_error": 923.7287287596237
+          },
+          {
+            "core_subspace_overlap_squared": 5.42752767109104e-25,
+            "neff": [
+              0.9999971601766384,
+              0.0003880692999021518
+            ],
+            "residual": 8.610398238934641e-13,
+            "relative_loss_error": 923.728728759719
+          }
+        ],
+        "certified": false,
+        "limitation": "Polygonal geometry, exploratory nearest spectrum only; Core transverse E matching only; full-vector and PML convergence pending."
+      }
+    },
+    {
+      "name": "tracking (buffer384, 384 65 10 3 .25)",
+      "data": {
+        "cluster_coupling_singular_values": [
+          0.3468706168844991,
+          0.34687044816982254
+        ],
+        "left_residuals": [
+          4.767950333153179e-14,
+          3.819527247662038e-14
+        ],
+        "adjoint_cluster_eigenvalues": [
+          [
+            3.6228867517141428,
+            -0.0000031342425578208237
+          ],
+          [
+            3.622886751714143,
+            -0.000003134242557819863
+          ]
+        ],
+        "coefficient_cluster_indicator": 2.8829207137023536,
+        "onset": 65,
+        "thickness": 10,
+        "sigma": 3,
+        "selected": [
+          0,
+          1
+        ],
+        "pair_singular_values": [
+          0.999988676990617,
+          0.9999886610169091
+        ],
+        "pair_sample_singular_values": [
+          1.1632365345856777,
+          0.8042889807805977
+        ],
+        "N": 384,
+        "dofs": 313729,
+        "triangles": 157056,
+        "reference": {
+          "m": 1,
+          "success": true,
+          "beta2": [
+            3.6228846794839717,
+            0.000003041712175557088
+          ],
+          "neff": [
+            0.9996807436807057,
+            4.1965744962052474e-7
+          ],
+          "det_residual": 5.323478392191753e-11,
+          "singular_ratio": 4.805385184772688e-11
+        },
+        "candidates": [
+          {
+            "core_subspace_overlap_squared": 0.9999773381330221,
+            "neff": [
+              0.9996810295811034,
+              4.3242351222767026e-7
+            ],
+            "residual": 1.3271072640744608e-14,
+            "relative_loss_error": 0.03042019775578675
+          },
+          {
+            "core_subspace_overlap_squared": 0.9999773381322064,
+            "neff": [
+              0.9996810295811035,
+              4.324235122275409e-7
+            ],
+            "residual": 1.293230711461566e-14,
+            "relative_loss_error": 0.03042019775547855
+          },
+          {
+            "core_subspace_overlap_squared": 4.6611794816592375e-23,
+            "neff": [
+              0.9996739352548415,
+              1.3452580343639287e-11
+            ],
+            "residual": 3.845428559603455e-15,
+            "relative_loss_error": 0.999967943901971
+          },
+          {
+            "core_subspace_overlap_squared": 7.182016794107432e-23,
+            "neff": [
+              0.9996739352548415,
+              1.3452454669746945e-11
+            ],
+            "residual": 3.885374246471542e-15,
+            "relative_loss_error": 0.9999679442014388
+          },
+          {
+            "core_subspace_overlap_squared": 2.0789936036770715e-24,
+            "neff": [
+              1.0000199372525063,
+              0.0002765187612444868
+            ],
+            "residual": 3.567953499554897e-13,
+            "relative_loss_error": 657.9154118305987
+          },
+          {
+            "core_subspace_overlap_squared": 3.1953835585124605e-28,
+            "neff": [
+              0.9991909591973024,
+              7.389404795553186e-7
+            ],
+            "residual": 2.631660565927185e-13,
+            "relative_loss_error": 0.7608182107180643
+          },
+          {
+            "core_subspace_overlap_squared": 0.531498380380677,
+            "neff": [
+              0.9999993079635682,
+              0.0002945632144783338
+            ],
+            "residual": 2.1737203022377372e-13,
+            "relative_loss_error": 700.9134647667821
+          },
+          {
+            "core_subspace_overlap_squared": 0.5314534212284748,
+            "neff": [
+              0.9999993079635683,
+              0.0002945632144783013
+            ],
+            "residual": 8.15455720247202e-13,
+            "relative_loss_error": 700.9134647667046
+          },
+          {
+            "core_subspace_overlap_squared": 4.501362328614402e-25,
+            "neff": [
+              0.9999384718449991,
+              0.0003485596099890281
+            ],
+            "residual": 3.090169485267516e-13,
+            "relative_loss_error": 829.5812521717728
+          },
+          {
+            "core_subspace_overlap_squared": 6.119171596701403e-26,
+            "neff": [
+              0.9999384718449992,
+              0.0003485596099889308
+            ],
+            "residual": 3.630163036904158e-13,
+            "relative_loss_error": 829.581252171541
+          },
+          {
+            "core_subspace_overlap_squared": 4.855305471150226e-25,
+            "neff": [
+              0.9998405331202965,
+              0.0004379784248646576
+            ],
+            "residual": 6.498695011103582e-13,
+            "relative_loss_error": 1042.6569760901411
+          },
+          {
+            "core_subspace_overlap_squared": 4.815286563720422e-22,
+            "neff": [
+              0.9998405331203035,
+              0.00043797842486230907
+            ],
+            "residual": 1.9554122914390094e-11,
+            "relative_loss_error": 1042.6569760845448
+          }
+        ],
+        "certified": false,
+        "limitation": "Polygonal geometry, exploratory nearest spectrum only; Core transverse E matching only; full-vector and PML convergence pending."
+      }
+    },
+    {
+      "name": "tracking (thickness384, 384 60 15 3 .25)",
+      "data": {
+        "cluster_coupling_singular_values": [
+          0.34697467754332345,
+          0.3469745022436764
+        ],
+        "left_residuals": [
+          3.9324111232136194e-14,
+          3.0164320075102745e-14
+        ],
+        "adjoint_cluster_eigenvalues": [
+          [
+            3.6228865789153337,
+            -0.0000031276922752775106
+          ],
+          [
+            3.622886578915334,
+            -0.0000031276922752767186
+          ]
+        ],
+        "coefficient_cluster_indicator": 2.8820561555203588,
+        "onset": 60,
+        "thickness": 15,
+        "sigma": 3,
+        "selected": [
+          0,
+          1
+        ],
+        "pair_singular_values": [
+          0.9999886577186828,
+          0.9999886439993488
+        ],
+        "pair_sample_singular_values": [
+          1.1524489085023777,
+          0.8196715886815187
+        ],
+        "N": 384,
+        "dofs": 313729,
+        "triangles": 157056,
+        "reference": {
+          "m": 1,
+          "success": true,
+          "beta2": [
+            3.6228846794839717,
+            0.000003041712175557088
+          ],
+          "neff": [
+            0.9996807436807057,
+            4.1965744962052474e-7
+          ],
+          "det_residual": 5.323478392191753e-11,
+          "singular_ratio": 4.805385184772688e-11
+        },
+        "candidates": [
+          {
+            "core_subspace_overlap_squared": 0.999977301843964,
+            "neff": [
+              0.9996810057404885,
+              4.3151979661638994e-7
+            ],
+            "residual": 1.4711520300043434e-14,
+            "relative_loss_error": 0.028266737565582956
+          },
+          {
+            "core_subspace_overlap_squared": 0.9999773018439534,
+            "neff": [
+              0.9996810057404886,
+              4.31519796616281e-7
+            ],
+            "residual": 1.3240653627071843e-14,
+            "relative_loss_error": 0.028266737565323385
+          },
+          {
+            "core_subspace_overlap_squared": 2.2028910543642787e-23,
+            "neff": [
+              0.9996725965665688,
+              5.769206965539704e-9
+            ],
+            "residual": 2.8946338469684047e-15,
+            "relative_loss_error": 0.986252580596969
+          },
+          {
+            "core_subspace_overlap_squared": 1.72704746739844e-23,
+            "neff": [
+              0.9996725965665688,
+              5.769206901226068e-9
+            ],
+            "residual": 2.784750024371533e-15,
+            "relative_loss_error": 0.9862525807502217
+          },
+          {
+            "core_subspace_overlap_squared": 3.707015516845687e-25,
+            "neff": [
+              1.0000613510902883,
+              0.00015145814546234544
+            ],
+            "residual": 3.828078547774473e-13,
+            "relative_loss_error": 359.90898803131336
+          },
+          {
+            "core_subspace_overlap_squared": 3.486540819455907e-28,
+            "neff": [
+              0.9991909525445959,
+              7.515048787564931e-7
+            ],
+            "residual": 2.5453771599985094e-13,
+            "relative_loss_error": 0.7907578655783221
+          },
+          {
+            "core_subspace_overlap_squared": 0.5633015299145706,
+            "neff": [
+              1.000048711969615,
+              0.00017425868624150971
+            ],
+            "residual": 2.5328147331819005e-13,
+            "relative_loss_error": 414.24030229674975
+          },
+          {
+            "core_subspace_overlap_squared": 0.5633429745865346,
+            "neff": [
+              1.000048711969615,
+              0.00017425868624150332
+            ],
+            "residual": 2.557058573474253e-13,
+            "relative_loss_error": 414.2403022967345
+          },
+          {
+            "core_subspace_overlap_squared": 5.1202199524716364e-26,
+            "neff": [
+              1.0000151452151302,
+              0.00024311347444417735
+            ],
+            "residual": 3.7450747667587473e-13,
+            "relative_loss_error": 578.3140921578128
+          },
+          {
+            "core_subspace_overlap_squared": 3.4053306174230874e-26,
+            "neff": [
+              1.0000151452151302,
+              0.00024311347444416724
+            ],
+            "residual": 3.5676354437399883e-13,
+            "relative_loss_error": 578.3140921577887
+          },
+          {
+            "core_subspace_overlap_squared": 2.9699011176851996e-26,
+            "neff": [
+              0.9999776332315771,
+              0.00034656074123490103
+            ],
+            "residual": 5.066718157271215e-13,
+            "relative_loss_error": 824.818156089636
+          },
+          {
+            "core_subspace_overlap_squared": 4.018336528409998e-24,
+            "neff": [
+              0.9999776332315782,
+              0.0003465607412341541
+            ],
+            "residual": 1.7699977291214884e-12,
+            "relative_loss_error": 824.8181560878561
+          }
+        ],
+        "certified": false,
+        "limitation": "Polygonal geometry, exploratory nearest spectrum only; Core transverse E matching only; full-vector and PML convergence pending."
+      }
+    }
+  ]
+}

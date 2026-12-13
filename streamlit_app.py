@@ -237,3 +237,31 @@ with export:
 
 st.divider()
 st.caption("ARF Multiphysics Studio · Research software · Calculations are conditional on the stated models and inputs · © 2026")
+
+
+with st.expander("Journal research evidence — hollow-core optical verification", expanded=True):
+    st.markdown("### Beyond Eigenpair Residuals")
+    st.caption("Archived six-capillary calculations at 3.3 µm; index-one gas. Exploratory eigenpairs, not certified sensor performance.")
+    root = Path(__file__).resolve().parent / "research/hollow-core-verification/data"
+    cases = {p.stem: json.loads(p.read_text()) for p in sorted(root.glob("*.json"))}
+    rows = []
+    for case, record in cases.items():
+        for index, mode in enumerate(record["modes"]):
+            rows.append({"Case":case,"Candidate":index,"Residual":mode["residual"],"Loss (dB/m)":mode["loss_db_m"],"Relative sensitivity (%)":mode["relative_sensitivity_index1_percent"],"Core power fraction":mode["core_power_fraction"],"Effective area (µm²)":mode["effective_area_um2"]})
+    if rows:
+        frame = pd.DataFrame(rows)
+        a1,a2,a3=st.columns(3)
+        a1.metric("Candidate eigenpairs",len(frame))
+        a2.metric("Negative attenuation",int((frame["Loss (dB/m)"]<0).sum()))
+        a3.metric("Residual ≤ 1e-8",int((frame["Residual"]<=1e-8).sum()))
+        case=st.selectbox("Archived mesh / PML case",list(cases),key="journal_case")
+        st.dataframe(frame[frame["Case"]==case],hide_index=True,use_container_width=True)
+        fig=go.Figure()
+        for name, group in frame.groupby("Case"):
+            fig.add_trace(go.Scatter(x=group["Residual"],y=group["Loss (dB/m)"],mode="markers",name=name))
+        fig.update_layout(xaxis_type="log",xaxis_title="Algebraic residual",yaxis_title="Confinement loss (dB/m)")
+        st.plotly_chart(fig,use_container_width=True)
+        st.download_button("Download all candidate results CSV",frame.to_csv(index=False),"six_capillary_candidates.csv","text/csv")
+        st.download_button("Download selected numerical record",json.dumps(cases[case],indent=2),case+".json","application/json")
+        st.markdown("[Research source and benchmark records](https://github.com/drmaka/Uncertainty-Aware-Multiphysics/tree/main/research/hollow-core-verification)")
+        st.caption("Negative attenuation is a numerical verification failure under the passive sign convention. Full-domain loss convergence and flux certification remain unestablished.")
