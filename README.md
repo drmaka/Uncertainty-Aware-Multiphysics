@@ -42,4 +42,6 @@ The independent mapped-quadratic mesh audit is published in [evidence/P01D_mappe
 
 Numerical evidence resides in `evidence/`; representative meshes in `sample_meshes/`; source code in `arfstudio/` and `research_sources/`; tests in `tests/`. Automated GitHub Actions checks cover regression tests, command-line execution and Streamlit startup.
 
-**Version:** 0.1.1 — research preview, P01-D evidence integration.
+**Additional published numerical evidence:** The [journal verification companion](research/hollow-core-verification/README.md) now includes higher-order and targeted-refinement source code, five and four complete six-candidate spectra respectively, and 24 cross-case field-comparison decisions. The [interactive evidence viewer](https://uncertainty-aware-multiphysics.streamlit.app/) presents the baseline and additional numerical summaries. The data remain exploratory; independent full-fibre confinement loss is not certified.
+
+**Version:** 0.1.2 — journal evidence extension.
