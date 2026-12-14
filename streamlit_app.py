@@ -279,6 +279,8 @@ with st.expander("Additional journal evidence — high-order and refinement resu
         t4.metric("Combined convergence passes", ev["field_compare_counts"]["both_pass"])
         st.warning("No independently certified six-capillary confinement loss; the finest wall resolution failed and independently labelled LOVF accuracy cannot be stated.")
         select = st.radio("Additional numerical investigations", ["Higher-order FEM (5 cases)", "Targeted local refinement (4 cases)", "Field comparison (24 assignments)", "Numerical evidence JSON"], horizontal=True, key="journal_extended_choice")
+        if select is None:
+            select = "Higher-order FEM (5 cases)"
         if select.startswith("Higher"):
             selected = ev["higher_order"]
         elif select.startswith("Targeted"):
