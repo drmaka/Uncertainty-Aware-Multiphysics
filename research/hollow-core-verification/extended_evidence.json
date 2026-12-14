@@ -1,0 +1,1215 @@
+{
+  "article": "Beyond Eigenpair Residuals: Numerical Verification of Confinement Loss in Hollow-Core Antiresonant Fibres",
+  "wavelength_um": 3.3,
+  "original_configurations": 26,
+  "original_eigenpairs": 282,
+  "additional_configurations": 9,
+  "additional_eigenpairs": 54,
+  "total_configurations": 35,
+  "total_eigenpairs": 336,
+  "original_adjoint_evaluations": 120,
+  "original_contour_balance_evaluations": 756,
+  "certified": false,
+  "independent_reference_available": false,
+  "independent_lovf_labels": false,
+  "higher_order": [
+    {
+      "scale": 16,
+      "sigma": 3,
+      "dofs": 407953,
+      "mesh": {
+        "vertices": 29305,
+        "triangles": 58352,
+        "nonmanifold": 0,
+        "min_area": 0.022537929935709355,
+        "min_quality": 0.01366370323608345,
+        "median_quality": 0.5105565575484889,
+        "domains": {
+          "1": {
+            "max_edge": 2.1667458856952195,
+            "target": 2.1866666666666665,
+            "fraction_passing": 1
+          },
+          "2": {
+            "max_edge": 8.774793131100441,
+            "target": 8.8,
+            "fraction_passing": 1
+          },
+          "3": {
+            "max_edge": 5.234478036987029,
+            "target": 5.28,
+            "fraction_passing": 1
+          }
+        }
+      },
+      "modes": [
+        {
+          "neff": [
+            0.999696612958189,
+            0.000005569233514036857
+          ],
+          "loss_db_m": 92.10340018879262,
+          "residual": 4.414863624972725e-15
+        },
+        {
+          "neff": [
+            0.9996384422557378,
+            0.000006470395529232971
+          ],
+          "loss_db_m": 107.00672315259915,
+          "residual": 6.4454843219296744e-15
+        },
+        {
+          "neff": [
+            0.9997221499784805,
+            4.219568577429021e-9
+          ],
+          "loss_db_m": 0.069782782914645,
+          "residual": 9.372420447786523e-15
+        },
+        {
+          "neff": [
+            0.9997221595345571,
+            3.0473715746626657e-10
+          ],
+          "loss_db_m": 0.0050397111731388085,
+          "residual": 1.6264417362646822e-15
+        },
+        {
+          "neff": [
+            0.9997290302218219,
+            0.00002265108209497546
+          ],
+          "loss_db_m": 374.60122180987673,
+          "residual": 5.814961462372424e-15
+        },
+        {
+          "neff": [
+            0.9996120989354575,
+            0.000005789135218649851
+          ],
+          "loss_db_m": 95.7401115335621,
+          "residual": 7.514541664916499e-15
+        }
+      ],
+      "certified": false,
+      "limitation": "Independent library assembly on existing polygonal mesh; physical matching, wall resolution and flux certification pending."
+    },
+    {
+      "scale": 24,
+      "sigma": 2,
+      "dofs": 193557,
+      "mesh": {
+        "vertices": 13991,
+        "triangles": 27724,
+        "nonmanifold": 0,
+        "min_area": 0.022537929935709355,
+        "min_quality": 0.01366370323608345,
+        "median_quality": 0.5560636687551328,
+        "domains": {
+          "1": {
+            "max_edge": 3.2706519259588545,
+            "target": 3.28,
+            "fraction_passing": 1
+          },
+          "2": {
+            "max_edge": 13.164133366775053,
+            "target": 13.200000000000001,
+            "fraction_passing": 1
+          },
+          "3": {
+            "max_edge": 5.297601169742753,
+            "target": 7.92,
+            "fraction_passing": 1
+          }
+        }
+      },
+      "modes": [
+        {
+          "neff": [
+            0.9996730148119014,
+            0.00000890998487986933
+          ],
+          "loss_db_m": 147.35239615978244,
+          "residual": 1.9446421381175637e-15
+        },
+        {
+          "neff": [
+            0.9996601355834507,
+            0.000008742551588870055
+          ],
+          "loss_db_m": 144.58340194056632,
+          "residual": 2.078745401846238e-15
+        },
+        {
+          "neff": [
+            0.9997219994766464,
+            7.3257988382079135e-9
+          ],
+          "loss_db_m": 0.12115329342852009,
+          "residual": 4.787504397186717e-15
+        },
+        {
+          "neff": [
+            0.9997220686270176,
+            4.597824514895978e-9
+          ],
+          "loss_db_m": 0.07603833996652613,
+          "residual": 2.13856284548146e-15
+        },
+        {
+          "neff": [
+            0.9996280521605942,
+            0.00001558676507733308
+          ],
+          "loss_db_m": 257.77228732607335,
+          "residual": 3.777612161697537e-15
+        },
+        {
+          "neff": [
+            0.9995923938861923,
+            0.000014216320622813187
+          ],
+          "loss_db_m": 235.1080205624294,
+          "residual": 4.8405922340576026e-11
+        }
+      ],
+      "certified": false,
+      "limitation": "Independent library assembly on existing polygonal mesh; physical matching, wall resolution and flux certification pending."
+    },
+    {
+      "scale": 24,
+      "sigma": 3,
+      "dofs": 193557,
+      "mesh": {
+        "vertices": 13991,
+        "triangles": 27724,
+        "nonmanifold": 0,
+        "min_area": 0.022537929935709355,
+        "min_quality": 0.01366370323608345,
+        "median_quality": 0.5560636687551328,
+        "domains": {
+          "1": {
+            "max_edge": 3.2706519259588545,
+            "target": 3.28,
+            "fraction_passing": 1
+          },
+          "2": {
+            "max_edge": 13.164133366775053,
+            "target": 13.200000000000001,
+            "fraction_passing": 1
+          },
+          "3": {
+            "max_edge": 5.297601169742753,
+            "target": 7.92,
+            "fraction_passing": 1
+          }
+        }
+      },
+      "modes": [
+        {
+          "neff": [
+            0.9996753848230748,
+            0.000008128826146914599
+          ],
+          "loss_db_m": 134.43367490110984,
+          "residual": 1.9988327346516714e-15
+        },
+        {
+          "neff": [
+            0.9996622634519096,
+            0.000008992244799390826
+          ],
+          "loss_db_m": 148.71280208783165,
+          "residual": 2.1597444118619585e-15
+        },
+        {
+          "neff": [
+            0.9997220021319636,
+            6.485131899170821e-9
+          ],
+          "loss_db_m": 0.1072504316942315,
+          "residual": 5.031411431271809e-15
+        },
+        {
+          "neff": [
+            0.999722069938508,
+            4.302144047606919e-9
+          ],
+          "loss_db_m": 0.0711484073863795,
+          "residual": 2.177037049675707e-15
+        },
+        {
+          "neff": [
+            0.9996344743269863,
+            0.000016761857722212792
+          ],
+          "loss_db_m": 277.2058463351321,
+          "residual": 4.031690734255125e-15
+        },
+        {
+          "neff": [
+            0.9995963358607052,
+            0.000011253271825111857
+          ],
+          "loss_db_m": 186.10543007923923,
+          "residual": 7.314887273411807e-12
+        }
+      ],
+      "certified": false,
+      "limitation": "Independent library assembly on existing polygonal mesh; physical matching, wall resolution and flux certification pending."
+    },
+    {
+      "scale": 24,
+      "sigma": 4,
+      "dofs": 193557,
+      "mesh": {
+        "vertices": 13991,
+        "triangles": 27724,
+        "nonmanifold": 0,
+        "min_area": 0.022537929935709355,
+        "min_quality": 0.01366370323608345,
+        "median_quality": 0.5560636687551328,
+        "domains": {
+          "1": {
+            "max_edge": 3.2706519259588545,
+            "target": 3.28,
+            "fraction_passing": 1
+          },
+          "2": {
+            "max_edge": 13.164133366775053,
+            "target": 13.200000000000001,
+            "fraction_passing": 1
+          },
+          "3": {
+            "max_edge": 5.297601169742753,
+            "target": 7.92,
+            "fraction_passing": 1
+          }
+        }
+      },
+      "modes": [
+        {
+          "neff": [
+            0.9996769009284544,
+            0.000006777260727984788
+          ],
+          "loss_db_m": 112.0816276494956,
+          "residual": 2.0612026285169608e-15
+        },
+        {
+          "neff": [
+            0.9996642061195624,
+            0.000008098364754784078
+          ],
+          "loss_db_m": 133.92990759046756,
+          "residual": 2.1972319717494368e-15
+        },
+        {
+          "neff": [
+            0.9996390229719747,
+            0.000014964713079071012
+          ],
+          "loss_db_m": 247.48485657105718,
+          "residual": 4.227544643287486e-15
+        },
+        {
+          "neff": [
+            0.9997220037048311,
+            4.53968631496097e-9
+          ],
+          "loss_db_m": 0.07507685650899577,
+          "residual": 5.945663104658017e-15
+        },
+        {
+          "neff": [
+            0.999722070817631,
+            3.870606014825935e-9
+          ],
+          "loss_db_m": 0.0640116766262607,
+          "residual": 2.3954732461667206e-15
+        },
+        {
+          "neff": [
+            0.9995974668247064,
+            0.00000919311555999422
+          ],
+          "loss_db_m": 152.0347816750498,
+          "residual": 3.430106506149889e-12
+        }
+      ],
+      "certified": false,
+      "limitation": "Independent library assembly on existing polygonal mesh; physical matching, wall resolution and flux certification pending."
+    },
+    {
+      "scale": 32,
+      "sigma": 3,
+      "dofs": 116169,
+      "mesh": {
+        "vertices": 8381,
+        "triangles": 16632,
+        "nonmanifold": 0,
+        "min_area": 0.022537929935709355,
+        "min_quality": 0.01366370323608345,
+        "median_quality": 0.5980824052595708,
+        "domains": {
+          "1": {
+            "max_edge": 4.333491771390408,
+            "target": 4.373333333333333,
+            "fraction_passing": 1
+          },
+          "2": {
+            "max_edge": 17.54958626220088,
+            "target": 17.6,
+            "fraction_passing": 1
+          },
+          "3": {
+            "max_edge": 8.847134814652932,
+            "target": 10.56,
+            "fraction_passing": 1
+          }
+        }
+      },
+      "modes": [
+        {
+          "neff": [
+            0.9996767670078105,
+            0.00002190489358424873
+          ],
+          "loss_db_m": 362.2608344214645,
+          "residual": 1.8770363915686808e-15
+        },
+        {
+          "neff": [
+            0.9996528508521039,
+            0.000012931247015338124
+          ],
+          "loss_db_m": 213.85560792018447,
+          "residual": 1.9419527160714986e-15
+        },
+        {
+          "neff": [
+            0.9997210481325753,
+            2.088294413603996e-7
+          ],
+          "loss_db_m": 3.4535994154924916,
+          "residual": 2.301113513369664e-15
+        },
+        {
+          "neff": [
+            0.9997219121191554,
+            0.0000018712311056154925
+          ],
+          "loss_db_m": 30.94622391606185,
+          "residual": 2.9389199579748616e-15
+        },
+        {
+          "neff": [
+            0.9997225901036167,
+            0.000010098642180459062
+          ],
+          "loss_db_m": 167.01028602337158,
+          "residual": 1.9574026209296656e-15
+        },
+        {
+          "neff": [
+            0.9996061689087826,
+            0.00002450151842277472
+          ],
+          "loss_db_m": 405.2035438697463,
+          "residual": 4.454999631279864e-14
+        }
+      ],
+      "certified": false,
+      "limitation": "Independent library assembly on existing polygonal mesh; physical matching, wall resolution and flux certification pending."
+    }
+  ],
+  "targeted_refinement": [
+    {
+      "scale": 6,
+      "sigma": 3,
+      "dofs": 1156369,
+      "mesh": {
+        "vertices": 83257,
+        "triangles": 165488,
+        "nonmanifold": 0,
+        "min_area": 0.0015660685907669565,
+        "min_quality": 0.0015597542307747617,
+        "median_quality": 0.5980824052595906,
+        "domains": {
+          "1": {
+            "max_edge": 3.643196413947842,
+            "target": 0.82,
+            "fraction_passing": 0.8859690286250587
+          },
+          "2": {
+            "max_edge": 12.500000000000004,
+            "target": 3.3000000000000003,
+            "fraction_passing": 0.6222043974709823
+          },
+          "3": {
+            "max_edge": 1.3244002924357026,
+            "target": 1.98,
+            "fraction_passing": 1
+          }
+        }
+      },
+      "wall_max_edge": 0.5152105804378897,
+      "wall_target": 0.13666666666666666,
+      "wall_target_met": false,
+      "modes": [
+        {
+          "neff": [
+            0.9996741303256206,
+            0.000003292355704839145
+          ],
+          "loss_db_m": 54.44863360144021,
+          "residual": 5.834050563161306e-14
+        },
+        {
+          "neff": [
+            0.9996815618072584,
+            0.000007711941893957196
+          ],
+          "loss_db_m": 127.53928681596922,
+          "residual": 5.766086439767677e-14
+        },
+        {
+          "neff": [
+            0.9997221581667219,
+            1.0808200294735034e-9
+          ],
+          "loss_db_m": 0.017874488375421695,
+          "residual": 2.9608375971810344e-13
+        },
+        {
+          "neff": [
+            0.9997221518419332,
+            2.3582473036921233e-9
+          ],
+          "loss_db_m": 0.039000446759621964,
+          "residual": 3.548877201854817e-14
+        },
+        {
+          "neff": [
+            0.9997307009358418,
+            0.0000057765010750254265
+          ],
+          "loss_db_m": 95.53116939038384,
+          "residual": 1.500035584085154e-13
+        },
+        {
+          "neff": [
+            0.9996265555018383,
+            0.00000559092754302704
+          ],
+          "loss_db_m": 92.46217376665642,
+          "residual": 8.877202637987587e-14
+        }
+      ],
+      "certified": false,
+      "limitation": "Independent library assembly on existing polygonal mesh; physical matching, wall resolution and flux certification pending."
+    },
+    {
+      "scale": 6,
+      "sigma": 2,
+      "dofs": 1156369,
+      "mesh": {
+        "vertices": 83257,
+        "triangles": 165488,
+        "nonmanifold": 0,
+        "min_area": 0.0015660685907669565,
+        "min_quality": 0.0015597542307747617,
+        "median_quality": 0.5980824052595906,
+        "domains": {
+          "1": {
+            "max_edge": 3.643196413947842,
+            "target": 0.82,
+            "fraction_passing": 0.8859690286250587
+          },
+          "2": {
+            "max_edge": 12.500000000000004,
+            "target": 3.3000000000000003,
+            "fraction_passing": 0.6222043974709823
+          },
+          "3": {
+            "max_edge": 1.3244002924357026,
+            "target": 1.98,
+            "fraction_passing": 1
+          }
+        }
+      },
+      "wall_max_edge": 0.5152105804378897,
+      "wall_target": 0.13666666666666666,
+      "wall_target_met": false,
+      "modes": [
+        {
+          "neff": [
+            0.9996775723796142,
+            0.000006931511666144408
+          ],
+          "loss_db_m": 114.63261349898536,
+          "residual": 5.430622003530493e-14
+        },
+        {
+          "neff": [
+            0.9996726013022391,
+            0.0000037912852653047767
+          ],
+          "loss_db_m": 62.6998783836464,
+          "residual": 5.453744690042611e-14
+        },
+        {
+          "neff": [
+            0.9997269078970832,
+            0.000005987820287747347
+          ],
+          "loss_db_m": 99.02594438372034,
+          "residual": 1.236533758105727e-13
+        },
+        {
+          "neff": [
+            0.9997221575767924,
+            1.112295874580705e-9
+          ],
+          "loss_db_m": 0.018395032603075682,
+          "residual": 2.6604868012911333e-13
+        },
+        {
+          "neff": [
+            0.9997221518628967,
+            4.074336097219583e-9
+          ],
+          "loss_db_m": 0.06738094337758366,
+          "residual": 3.757113114608562e-14
+        },
+        {
+          "neff": [
+            0.9996236186551081,
+            0.0000047497237967982785
+          ],
+          "loss_db_m": 78.55043437129044,
+          "residual": 7.172937829084716e-14
+        }
+      ],
+      "certified": false,
+      "limitation": "Independent library assembly on existing polygonal mesh; physical matching, wall resolution and flux certification pending."
+    },
+    {
+      "scale": 4,
+      "sigma": 3,
+      "dofs": 1069891,
+      "mesh": {
+        "vertices": 77080,
+        "triangles": 153134,
+        "nonmanifold": 0,
+        "min_area": 0.0015660685907669565,
+        "min_quality": 0.0015597542307747617,
+        "median_quality": 0.5980824052595896,
+        "domains": {
+          "1": {
+            "max_edge": 3.643196413947842,
+            "target": 0.5466666666666666,
+            "fraction_passing": 0.8716610128176482
+          },
+          "2": {
+            "max_edge": 12.500000000000004,
+            "target": 2.2,
+            "fraction_passing": 0.22034538076814192
+          },
+          "3": {
+            "max_edge": 1.3244002924357026,
+            "target": 1.32,
+            "fraction_passing": 0.8489583333333334
+          }
+        }
+      },
+      "wall_max_edge": 0.5152105804378897,
+      "wall_target": 0.205,
+      "wall_target_met": false,
+      "modes": [
+        {
+          "neff": [
+            0.9996744254869294,
+            0.000003307101143671757
+          ],
+          "loss_db_m": 54.69249212350368,
+          "residual": 4.7090104558517394e-14
+        },
+        {
+          "neff": [
+            0.9996817390278974,
+            0.000007686545474635064
+          ],
+          "loss_db_m": 127.11928349481325,
+          "residual": 3.6852252236113535e-14
+        },
+        {
+          "neff": [
+            0.9997221518407987,
+            2.309128305119701e-9
+          ],
+          "loss_db_m": 0.03818812190899646,
+          "residual": 4.971326794407703e-14
+        },
+        {
+          "neff": [
+            0.9997221581779501,
+            1.0773215227290677e-9
+          ],
+          "loss_db_m": 0.01781663043753243,
+          "residual": 6.889181586544794e-14
+        },
+        {
+          "neff": [
+            0.9997308723820592,
+            0.000005774237074423882
+          ],
+          "loss_db_m": 95.49372758570709,
+          "residual": 1.0072348977127708e-13
+        },
+        {
+          "neff": [
+            0.9996267312125897,
+            0.0000055989126652466894
+          ],
+          "loss_db_m": 92.59423088106888,
+          "residual": 6.385538082402295e-14
+        }
+      ],
+      "certified": false,
+      "limitation": "Independent library assembly on existing polygonal mesh; physical matching, wall resolution and flux certification pending."
+    },
+    {
+      "scale": 6,
+      "sigma": 4,
+      "dofs": 1156369,
+      "mesh": {
+        "vertices": 83257,
+        "triangles": 165488,
+        "nonmanifold": 0,
+        "min_area": 0.0015660685907669565,
+        "min_quality": 0.0015597542307747617,
+        "median_quality": 0.5980824052595906,
+        "domains": {
+          "1": {
+            "max_edge": 3.643196413947842,
+            "target": 0.82,
+            "fraction_passing": 0.8859690286250587
+          },
+          "2": {
+            "max_edge": 12.500000000000004,
+            "target": 3.3000000000000003,
+            "fraction_passing": 0.6222043974709823
+          },
+          "3": {
+            "max_edge": 1.3244002924357026,
+            "target": 1.98,
+            "fraction_passing": 1
+          }
+        }
+      },
+      "wall_max_edge": 0.5152105804378897,
+      "wall_target": 0.13666666666666666,
+      "wall_target_met": false,
+      "modes": [
+        {
+          "neff": [
+            0.9996836861178375,
+            0.000006022091666750957
+          ],
+          "loss_db_m": 99.59272085797583,
+          "residual": 5.6804490100788045e-14
+        },
+        {
+          "neff": [
+            0.9996745215104123,
+            0.0000023882186269782573
+          ],
+          "loss_db_m": 39.49610936307591,
+          "residual": 5.85242810388398e-14
+        },
+        {
+          "neff": [
+            0.999722158321264,
+            7.995255273055991e-10
+          ],
+          "loss_db_m": 0.013222469378771983,
+          "residual": 3.3211581748636475e-13
+        },
+        {
+          "neff": [
+            0.9997221514133308,
+            1.6606452455152734e-9
+          ],
+          "loss_db_m": 0.027463577031526274,
+          "residual": 4.68159903531208e-14
+        },
+        {
+          "neff": [
+            0.99973142214456,
+            0.000003409629207326129
+          ],
+          "loss_db_m": 56.38809049508207,
+          "residual": 1.5745926931284998e-13
+        },
+        {
+          "neff": [
+            0.9996278426464251,
+            0.000004054726754243991
+          ],
+          "loss_db_m": 67.05664611855006,
+          "residual": 9.415848152109736e-14
+        }
+      ],
+      "certified": false,
+      "limitation": "Independent library assembly on existing polygonal mesh; physical matching, wall resolution and flux certification pending."
+    }
+  ],
+  "field_comparisons": [
+    {
+      "a": [
+        32,
+        3
+      ],
+      "b": [
+        24,
+        3
+      ],
+      "i": 0,
+      "j": 0,
+      "overlap": 0.0003249599937307031,
+      "loss_a": 362.2608344214645,
+      "loss_b": 134.43367490110984,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.000001382184735665426
+    },
+    {
+      "a": [
+        32,
+        3
+      ],
+      "b": [
+        24,
+        3
+      ],
+      "i": 1,
+      "j": 5,
+      "overlap": 0.0006243552697563598,
+      "loss_a": 213.85560792018447,
+      "loss_b": 186.10543007923923,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.00005651499139869287
+    },
+    {
+      "a": [
+        32,
+        3
+      ],
+      "b": [
+        24,
+        3
+      ],
+      "i": 2,
+      "j": 2,
+      "overlap": 0.5505806596888253,
+      "loss_a": 3.4535994154924916,
+      "loss_b": 0.1072504316942315,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 9.539993882645703e-7
+    },
+    {
+      "a": [
+        32,
+        3
+      ],
+      "b": [
+        24,
+        3
+      ],
+      "i": 3,
+      "j": 3,
+      "overlap": 0.430656872727713,
+      "loss_a": 30.94622391606185,
+      "loss_b": 0.0711484073863795,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 1.57819352586408e-7
+    },
+    {
+      "a": [
+        32,
+        3
+      ],
+      "b": [
+        24,
+        3
+      ],
+      "i": 4,
+      "j": 1,
+      "overlap": 0.0004495408380075898,
+      "loss_a": 167.01028602337158,
+      "loss_b": 148.71280208783165,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.00006032665170718765
+    },
+    {
+      "a": [
+        32,
+        3
+      ],
+      "b": [
+        24,
+        3
+      ],
+      "i": 5,
+      "j": 4,
+      "overlap": 0.0000847216961045283,
+      "loss_a": 405.2035438697463,
+      "loss_b": 277.2058463351321,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.000028305418203644628
+    },
+    {
+      "a": [
+        24,
+        3
+      ],
+      "b": [
+        16,
+        3
+      ],
+      "i": 0,
+      "j": 0,
+      "overlap": 0.0019216770647510388,
+      "loss_a": 134.43367490110984,
+      "loss_b": 92.10340018879262,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.000021228135114181867
+    },
+    {
+      "a": [
+        24,
+        3
+      ],
+      "b": [
+        16,
+        3
+      ],
+      "i": 1,
+      "j": 1,
+      "overlap": 0.0007434724544736612,
+      "loss_a": 148.71280208783165,
+      "loss_b": 107.00672315259915,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.000023821196171724957
+    },
+    {
+      "a": [
+        24,
+        3
+      ],
+      "b": [
+        16,
+        3
+      ],
+      "i": 2,
+      "j": 2,
+      "overlap": 0.7983585430543266,
+      "loss_a": 0.1072504316942315,
+      "loss_b": 0.069782782914645,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 1.4784651691801542e-7
+    },
+    {
+      "a": [
+        24,
+        3
+      ],
+      "b": [
+        16,
+        3
+      ],
+      "i": 3,
+      "j": 3,
+      "overlap": 0.7994190447479136,
+      "loss_a": 0.0711484073863795,
+      "loss_b": 0.0050397111731388085,
+      "loss_pass": false,
+      "index_pass": true,
+      "index_delta": 8.959604913538755e-8
+    },
+    {
+      "a": [
+        24,
+        3
+      ],
+      "b": [
+        16,
+        3
+      ],
+      "i": 4,
+      "j": 5,
+      "overlap": 0.0019412619646099697,
+      "loss_a": 277.2058463351321,
+      "loss_b": 95.7401115335621,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.00002237539152871726
+    },
+    {
+      "a": [
+        24,
+        3
+      ],
+      "b": [
+        16,
+        3
+      ],
+      "i": 5,
+      "j": 4,
+      "overlap": 0.0011349415859923967,
+      "loss_a": 186.10543007923923,
+      "loss_b": 374.60122180987673,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.00013269436111673638
+    },
+    {
+      "a": [
+        24,
+        2
+      ],
+      "b": [
+        24,
+        3
+      ],
+      "i": 0,
+      "j": 0,
+      "overlap": 0.9964664775648133,
+      "loss_a": 147.35239615978244,
+      "loss_b": 134.43367490110984,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.0000023700111734248352
+    },
+    {
+      "a": [
+        24,
+        2
+      ],
+      "b": [
+        24,
+        3
+      ],
+      "i": 1,
+      "j": 1,
+      "overlap": 0.9940019528268474,
+      "loss_a": 144.58340194056632,
+      "loss_b": 148.71280208783165,
+      "loss_pass": true,
+      "index_pass": false,
+      "index_delta": 0.000002127868458878801
+    },
+    {
+      "a": [
+        24,
+        2
+      ],
+      "b": [
+        24,
+        3
+      ],
+      "i": 2,
+      "j": 2,
+      "overlap": 0.9997618701067251,
+      "loss_a": 0.12115329342852009,
+      "loss_b": 0.1072504316942315,
+      "loss_pass": false,
+      "index_pass": true,
+      "index_delta": 2.6553171883492155e-9
+    },
+    {
+      "a": [
+        24,
+        2
+      ],
+      "b": [
+        24,
+        3
+      ],
+      "i": 3,
+      "j": 3,
+      "overlap": 0.9997642039465612,
+      "loss_a": 0.07603833996652613,
+      "loss_b": 0.0711484073863795,
+      "loss_pass": false,
+      "index_pass": true,
+      "index_delta": 1.3114903607558404e-9
+    },
+    {
+      "a": [
+        24,
+        2
+      ],
+      "b": [
+        24,
+        3
+      ],
+      "i": 4,
+      "j": 4,
+      "overlap": 0.981853933210751,
+      "loss_a": 257.77228732607335,
+      "loss_b": 277.2058463351321,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.000006422166392017203
+    },
+    {
+      "a": [
+        24,
+        2
+      ],
+      "b": [
+        24,
+        3
+      ],
+      "i": 5,
+      "j": 5,
+      "overlap": 0.9838369949152262,
+      "loss_a": 235.1080205624294,
+      "loss_b": 186.10543007923923,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.0000039419745129221084
+    },
+    {
+      "a": [
+        24,
+        3
+      ],
+      "b": [
+        24,
+        4
+      ],
+      "i": 0,
+      "j": 0,
+      "overlap": 0.9971968315039291,
+      "loss_a": 134.43367490110984,
+      "loss_b": 112.0816276494956,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.0000015161053795731405
+    },
+    {
+      "a": [
+        24,
+        3
+      ],
+      "b": [
+        24,
+        4
+      ],
+      "i": 1,
+      "j": 1,
+      "overlap": 0.996180953163246,
+      "loss_a": 148.71280208783165,
+      "loss_b": 133.92990759046756,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.000001942667652854446
+    },
+    {
+      "a": [
+        24,
+        3
+      ],
+      "b": [
+        24,
+        4
+      ],
+      "i": 2,
+      "j": 3,
+      "overlap": 0.9998559787097666,
+      "loss_a": 0.1072504316942315,
+      "loss_b": 0.07507685650899577,
+      "loss_pass": false,
+      "index_pass": true,
+      "index_delta": 1.5728675029080819e-9
+    },
+    {
+      "a": [
+        24,
+        3
+      ],
+      "b": [
+        24,
+        4
+      ],
+      "i": 3,
+      "j": 4,
+      "overlap": 0.9998572477029437,
+      "loss_a": 0.0711484073863795,
+      "loss_b": 0.0640116766262607,
+      "loss_pass": false,
+      "index_pass": true,
+      "index_delta": 8.791229966220726e-10
+    },
+    {
+      "a": [
+        24,
+        3
+      ],
+      "b": [
+        24,
+        4
+      ],
+      "i": 4,
+      "j": 2,
+      "overlap": 0.9938593051025412,
+      "loss_a": 277.2058463351321,
+      "loss_b": 247.48485657105718,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.00000454864498844465
+    },
+    {
+      "a": [
+        24,
+        3
+      ],
+      "b": [
+        24,
+        4
+      ],
+      "i": 5,
+      "j": 5,
+      "overlap": 0.9947685194284255,
+      "loss_a": 186.10543007923923,
+      "loss_b": 152.0347816750498,
+      "loss_pass": false,
+      "index_pass": false,
+      "index_delta": 0.0000011309640012280298
+    }
+  ],
+  "field_compare_counts": {
+    "total": 24,
+    "loss_pass": 1,
+    "index_pass": 5,
+    "both_pass": 0
+  },
+  "wall_preflight": {
+    "wall_max_edge_um": 0.5152105804378897,
+    "wall_target_um": 0.1025,
+    "target_met": false
+  },
+  "note": "The public JSON shows numerical summaries. It is not a complete archive of all extended binary field vectors or an independent full-fibre reference."
+}

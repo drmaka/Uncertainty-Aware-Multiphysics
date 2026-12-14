@@ -265,3 +265,38 @@ with st.expander("Journal research evidence — hollow-core optical verification
         st.download_button("Download selected numerical record",json.dumps(cases[case],indent=2),case+".json","application/json")
         st.markdown("[Research source and benchmark records](https://github.com/drmaka/Uncertainty-Aware-Multiphysics/tree/main/research/hollow-core-verification)")
         st.caption("Negative attenuation is a numerical verification failure under the passive sign convention. Full-domain loss convergence and flux certification remain unestablished.")
+
+
+with st.expander("Additional journal evidence — high-order and refinement results", expanded=False):
+    st.caption("Fixed 3.3 µm six-capillary numerical archive; all candidate losses are provisional. The web application displays stored records, not live high-memory Maxwell eigensolves.")
+    extended_path = Path(__file__).resolve().parent / "research/hollow-core-verification/extended_evidence.json"
+    if extended_path.is_file():
+        ev = json.loads(extended_path.read_text())
+        t1,t2,t3,t4 = st.columns(4)
+        t1.metric("Configurations (all campaigns)", ev["total_configurations"])
+        t2.metric("Candidate eigenpairs (all campaigns)", ev["total_eigenpairs"])
+        t3.metric("Additional field assignments", ev["field_compare_counts"]["total"])
+        t4.metric("Combined convergence passes", ev["field_compare_counts"]["both_pass"])
+        st.warning("No independently certified six-capillary confinement loss; the finest wall resolution failed and independently labelled LOVF accuracy cannot be stated.")
+        select = st.radio("Additional numerical investigations", ["Higher-order FEM (5 cases)", "Targeted local refinement (4 cases)", "Field comparison (24 assignments)", "Numerical evidence JSON"], horizontal=True, key="journal_extended_choice")
+        if select.startswith("Higher"):
+            selected = ev["higher_order"]
+        elif select.startswith("Targeted"):
+            selected = ev["targeted_refinement"]
+        else:
+            selected = None
+        if selected is not None:
+            rows=[]
+            for item in selected:
+                for number,mode in enumerate(item["modes"],start=1):
+                    rows.append({"Scale":item["scale"],"PML strength":item["sigma"],"Candidate":number,"Re(n_eff)":mode["neff"][0],"Im(n_eff)":mode["neff"][1],"Loss (dB/m)":mode["loss_db_m"],"Eigenpair residual":mode["residual"],"Degrees of freedom":item["dofs"]})
+            st.dataframe(pd.DataFrame(rows),hide_index=True,use_container_width=True)
+        elif select.startswith("Field"):
+            st.dataframe(pd.DataFrame(ev["field_comparisons"]),hide_index=True,use_container_width=True)
+            st.caption("Of 24 assignments: one loss comparison and five real-index comparisons pass separately; none passes both.")
+        else:
+            st.json({k:v for k,v in ev.items() if k not in ("higher_order","targeted_refinement","field_comparisons")},expanded=False)
+        st.download_button("Download extended journal evidence JSON", extended_path.read_bytes(),file_name="extended_evidence.json",mime="application/json",key="journal_evidence_download")
+        st.markdown("[Reproduction source and interpretation](https://github.com/drmaka/Uncertainty-Aware-Multiphysics/tree/main/research/hollow-core-verification)")
+    else:
+        st.info("Additional archived results are unavailable in this deployment.")
